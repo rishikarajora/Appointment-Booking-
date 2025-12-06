@@ -6,3 +6,36 @@ POST http://localhost:3000/transactions
 content-type: application/json
 
 { "amount": 10 }
+
+###
+
+# Array Partition Problem - Test Case 1
+POST http://localhost:3000/partition
+content-type: application/json
+
+{
+  "nums": [9, 4, 1, 3, 7],
+  "k": 4
+}
+
+###
+
+# Array Partition Problem - Test Case 2
+POST http://localhost:3000/partition
+content-type: application/json
+
+{
+  "nums": [3, 3, 4],
+  "k": 0
+}
+
+###
+
+# Array Partition Problem - Custom Test
+POST http://localhost:3000/partition
+content-type: application/json
+
+{
+  "nums": [1, 2, 3, 4, 5],
+  "k": 2
+}
